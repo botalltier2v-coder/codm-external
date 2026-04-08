@@ -1656,7 +1656,7 @@ static int currentItem = 0;
         ImGui_ImplAndroid_NewFrame(init_screen_x, init_screen_y);
         ImGui::NewFrame();
 		
-		ImGui::Begin(oxorany("CODM EXTERNAL | TELEGRAM : @EXSTARCOOL")); 
+		ImGui::Begin(oxorany("CODM EXTERNAL | TELEGRAM : @REALSTARCOOL")); 
 		ImGui::SetWindowSize({790, 750}, ImGuiCond_Once); 
 		static bool animate = true;	
         static float values[90] = {};
